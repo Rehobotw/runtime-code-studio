@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+    <div class="max-w-7xl mx-auto">
+        <!-- Header-->
+        <nav class="flex flex-col items-end bg-white w-full">
+            <!--nav log-->
+            <div class="flex justify-between w-full bg-[rgba(255,255,255,0.52)]">
+                <div class="flex gap-2 items-center">
+                    <!--logo-->
+                    <div class=""><img class="w-[35px] h-[25px]" src="./assets/logo.jpg"></div>
+                    <!--brand name-->
+                    <div>Runtime Code Studio</div>
+                </div>
+                <button><i  class=" fa-solid fa-bars"></i></button>
+            </div>
+            <!--nav buttons-->
+            <div class="flex flex-col gap-2 w-[150px] absolute h-[17vh] items-center border-2 hidden">
+                <button class="flex items-center gap-5"><span>something</span><i class="fa-solid fa-pause"></i></button>
+                <button class="flex items-center gap-5"><sapn>Download</sapn><i class="fas fa-download"></i></button>
+                <button class="flex items-center gap-10"><span>Theme</span><i class="fa-solid fa-moon"></i></button>
+                <button class="flex items-center gap-5"><span>Auto-Save</span><i class="fa-solid fa-toggle-off"></i></button>
+            </div>
+        </nav>
+        <!-- End of Header-->
+        <!-- Main Content -->
+        <main class="flex flex-col gap-4 justify-between">
+            <section class="flex flex-col bg-[hsla(210,50%,20%,0.1)] h-full">
+                <div class="flex gap-5 bg-[rgba(255,255,255,0)] w-full justify-between text-[13px]">
+                    <!--tabs-->
+                    <div class="flex gap-4">
+                        <!--Single tab-->
+                        <div class="flex items-center gap-1 border-gray-600 border-2 p-1 border-b-0 rounded-sm">
+                            <i class="fa-brands fa-js"></i>
+                            <P>index.js</P>
+                        </div>
+                        <!--Single tab-->
+                        <div class="flex items-center gap-1">
+                            <i class="fa-brands fa-css3"></i>
+                            <p>style.css</p>
+                        </div>
+                        <!--Single tab-->
+                        <div class="flex items-center gap-1">
+                            <i class="fa-brands fa-html5"></i>
+                            <p>index.html</p>
+                        </div>
+                    </div>
+                    <!--end of tabs-->
+                    <div class="flex gap-3">
+                        <button><i class="fa-solid fa-play"></i></button>
+                        <button class="hidden"><i class="fa-solid fa-table-columns"></i></button>
+                        <button><i class="fa-solid fa-ellipsis"></i></button>
+                    </div>
+                </div>
+                <div class="flex w-full h-screen ">
+
+                </div>    
+            </section>
+            <section class="flex flex-col ">
+                <!--tab-->
+                <div class="flex justify-between text-[13px]">
+                    <div class="flex items-center gap-2 border-gray-600 border-2 p-1 border-b-0 rounded-sm">
+                        <i class="fa-solid fa-window-maximize"></i>
+                        <p>Live Preview</p>
+                        <i class="fa-solid fa-x text-[12px]"></i>
+                    </div>
+                    <button><i class="fa-solid fa-ellipsis"></i></button>                 
+                </div>
+                <!--end of tab-->
+                <div class="flex justify-between bg-amber-600">
+                    <div class="flex gap-1.5">
+                        <button><i class="fa-solid fa-arrow-left"></i></button>
+                        <button><i class="fa-solid fa-arrow-right"></i></button>
+                        <button class="text-[15px]"><i class="fa-solid fa-arrow-rotate-right"></i></button>
+                    </div>
+                    <input placeholder="preview/ ">
+                    <button><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                </div>
+                <div class="flex h-screen w-full bg-red-600">
+                    
+                </div>
+            </section>
+        </main>
+        <!-- End of Main Content -->
+        <!-- Footer -->
+        <footer class="flex justify-end gap-3 text-[12px]">
+            <p>Ln,18,Col 32</p>
+            <p>JavaScript</p>
+            <p>Saved Locally</p>
+        </footer>
+        <!-- End of Footer -->
+     </div>
+    <script src="index.js"></script>
+</body>
+</html>
