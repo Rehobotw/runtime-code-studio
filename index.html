@@ -22,17 +22,18 @@
                 <button><i  class=" fa-solid fa-bars"></i></button>
             </div>
             <!--nav buttons-->
-            <div class="flex flex-col gap-2 w-[150px] absolute h-[17vh] items-center border-2 hidden">
-                <button class="flex items-center gap-5"><span>something</span><i class="fa-solid fa-pause"></i></button>
-                <button class="flex items-center gap-5"><sapn>Download</sapn><i class="fas fa-download"></i></button>
-                <button class="flex items-center gap-10"><span>Theme</span><i class="fa-solid fa-moon"></i></button>
-                <button class="flex items-center gap-5"><span>Auto-Save</span><i class="fa-solid fa-toggle-off"></i></button>
+            <div class="flex flex-col gap-2 w-[130px] absolute h-[210px] right-0 top-8 items-start border-2 bg-amber-400 p-3 rounded-2xl hidden">
+                <button class="ml-22">X</button>
+                <button class="flex items-center gap-2"><i class="fa-solid fa-pause"></i><span>something</span></button>
+                <button class="flex items-center gap-2"><i class="fas fa-download"></i><sapn>Download</sapn></button>
+                <button class="flex items-center gap-2"><i class="fa-solid fa-moon"></i><span>Theme</span></button>
+                <button class="flex items-center gap-2"><i class="fa-solid fa-toggle-off"></i><span>Auto-Save</span></button>
             </div>
         </nav>
         <!-- End of Header-->
         <!-- Main Content -->
         <main class="flex flex-col gap-4 justify-between">
-            <section class="flex flex-col bg-[hsla(210,50%,20%,0.1)] h-full">
+            <section class="flex flex-col p-2  h-full">
                 <div class="flex gap-5 bg-[rgba(255,255,255,0)] w-full justify-between text-[13px]">
                     <!--tabs-->
                     <div class="flex gap-4">
@@ -63,9 +64,9 @@
 
                 </div>    
             </section>
-            <section class="flex flex-col ">
+            <section class="flex flex-col">
                 <!--tab-->
-                <div class="flex justify-between text-[13px]">
+                <div class="flex justify-between text-[13px] px-2">
                     <div class="flex items-center gap-2 border-gray-600 border-2 p-1 border-b-0 rounded-sm">
                         <i class="fa-solid fa-window-maximize"></i>
                         <p>Live Preview</p>
@@ -74,13 +75,13 @@
                     <button><i class="fa-solid fa-ellipsis"></i></button>                 
                 </div>
                 <!--end of tab-->
-                <div class="flex justify-between bg-amber-600">
+                <div class="flex justify-between bg-amber-600 p-2 gap-2">
                     <div class="flex gap-1.5">
                         <button><i class="fa-solid fa-arrow-left"></i></button>
                         <button><i class="fa-solid fa-arrow-right"></i></button>
                         <button class="text-[15px]"><i class="fa-solid fa-arrow-rotate-right"></i></button>
                     </div>
-                    <input placeholder="preview/ ">
+                    <input class="w-[50vh] bg-amber-50 p-1 rounded-2xl" placeholder="localhost:preview/ ">
                     <button><i class="fa-solid fa-ellipsis-vertical"></i></button>
                 </div>
                 <div class="flex h-screen w-full bg-red-600">
